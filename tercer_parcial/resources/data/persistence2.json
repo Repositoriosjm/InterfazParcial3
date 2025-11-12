@@ -1,0 +1,7 @@
+[
+{"reservationCode":"1","entryDate":"2000-02-01T01:02:01","departureDate":"2003-01-01T01:01:01","customerName":"c1","numberRoom":1,"deleted":false},
+{"reservationCode":"2","entryDate":"2000-01-02T03:01:02","departureDate":"2002-01-01T01:01:01","customerName":"c2","numberRoom":2,"deleted":false},
+{"reservationCode":"3","entryDate":"2000-02-03T02:02:12","departureDate":"2002-02-03T01:02:03","customerName":"c3","numberRoom":3,"deleted":false},
+{"reservationCode":"4","entryDate":"2000-02-01T02:01:02","departureDate":"2002-02-01T01:01:01","customerName":"c4","numberRoom":4,"deleted":false},
+{"reservationCode":"5","entryDate":"2001-01-03T01:02:12","departureDate":"2004-03-04T02:02:02","customerName":"c5","numberRoom":5,"deleted":false},
+{"reservationCode":"6","entryDate":"2002-01-01T01:01:01","departureDate":"2003-02-03T02:03:02","customerName":"c6","numberRoom":2,"deleted":true}
